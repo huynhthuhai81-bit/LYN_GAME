@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="desertSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#190d07"/>
+      <stop offset="42%" stop-color="#431c0d"/>
+      <stop offset="76%" stop-color="#9a4419"/>
+      <stop offset="100%" stop-color="#d9873b"/>
+    </linearGradient>
+    <radialGradient id="sunsetSun" cx="72%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#ffe7b3" stop-opacity="0.95"/>
+      <stop offset="30%" stop-color="#f59e42" stop-opacity="0.65"/>
+      <stop offset="68%" stop-color="#9e2a1c" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#190d07" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="duneFar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7c3615"/>
+      <stop offset="100%" stop-color="#2b1309"/>
+    </linearGradient>
+    <linearGradient id="duneMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52220e"/>
+      <stop offset="100%" stop-color="#1c0c06"/>
+    </linearGradient>
+    <linearGradient id="sandRibbon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e7be82" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#f6cf8e" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#d97736" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="300" fill="url(#desertSky)"/>
+  <rect width="1440" height="300" fill="url(#sunsetSun)"/>
+  <!-- Sunset Solar Disc -->
+  <circle cx="1040" cy="136" r="54" fill="#fde6b4" fill-opacity="0.82"/>
+  <circle cx="1040" cy="136" r="78" fill="none" stroke="#f5b963" stroke-width="1" stroke-opacity="0.35"/>
+  <!-- Sunagakure-inspired Distant Desert Domes Silhouette -->
+  <g fill="#3a180a" opacity="0.72">
+    <path d="M520 198 C520 154 585 154 585 198 Z"/>
+    <path d="M595 202 C595 142 685 142 685 202 Z"/>
+    <path d="M695 204 C695 162 752 162 752 204 Z"/>
+    <rect x="632" y="138" width="16" height="12" rx="2"/>
+  </g>
+  <!-- Rolling Desert Dunes -->
+  <path d="M-20 218 Q240 158 510 202 T1040 192 T1460 176 L1460 310 L-20 310 Z" fill="url(#duneFar)"/>
+  <path d="M-20 250 Q310 196 640 238 T1220 218 T1460 232 L1460 310 L-20 310 Z" fill="url(#duneMid)"/>
+  <!-- Swirling Golden Sand Ribbons (Gaara Sand Stream) -->
+  <path d="M-60 225 C220 185 440 255 760 175 C1010 112 1210 182 1480 120" fill="none" stroke="url(#sandRibbon)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M-40 248 C280 210 540 278 880 198 C1110 144 1280 208 1500 155" fill="none" stroke="url(#sandRibbon)" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Subtle Crimson Seal Ring Accent -->
+  <circle cx="1040" cy="136" r="106" fill="none" stroke="#8c1d18" stroke-width="1.2" stroke-dasharray="10 8" stroke-opacity="0.45"/>
+</svg>

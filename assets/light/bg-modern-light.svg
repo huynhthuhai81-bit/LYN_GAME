@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8f3ff"/>
+      <stop offset="45%" stop-color="#d8e6ff"/>
+      <stop offset="78%" stop-color="#e9dfff"/>
+      <stop offset="100%" stop-color="#f7f2ff"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="76%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#bae6fd" stop-opacity="0.65"/>
+      <stop offset="70%" stop-color="#c4b5fd" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#e0e7ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="prism1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#93c5fd" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#c4b5fd" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="ray" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cloud" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#dbeafe" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="300" fill="url(#sky)"/>
+  <rect width="1440" height="300" fill="url(#sunGlow)"/>
+  <!-- Soft Anime Sunlit Light Rays -->
+  <polygon points="880,0 1160,0 740,300 560,300" fill="url(#ray)" opacity="0.45"/>
+  <polygon points="1040,0 1240,0 960,300 820,300" fill="url(#ray)" opacity="0.35"/>
+  <!-- Ethereal Anime Clouds -->
+  <path d="M-40 245 Q120 175 290 215 T630 205 T980 220 T1320 185 T1500 220 L1500 310 L-40 310 Z" fill="url(#cloud)"/>
+  <path d="M120 265 Q300 205 490 240 T880 235 T1260 215 T1480 250 L1480 310 L120 310 Z" fill="#ffffff" fill-opacity="0.55"/>
+  <!-- Floating Crystal Glass Prisms -->
+  <g opacity="0.82">
+    <polygon points="1080,45 1135,105 1080,175 1025,105" fill="url(#prism1)" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.8"/>
+    <polygon points="1080,45 1135,105 1080,115" fill="#ffffff" fill-opacity="0.45"/>
+    <polygon points="310,65 348,108 310,152 272,108" fill="url(#prism1)" stroke="#ffffff" stroke-width="1" stroke-opacity="0.7"/>
+    <polygon points="940,130 968,162 940,196 912,162" fill="url(#prism1)" stroke="#ffffff" stroke-width="0.9" stroke-opacity="0.7"/>
+    <circle cx="1095" cy="84" r="46" fill="none" stroke="#ffffff" stroke-width="1" stroke-opacity="0.45"/>
+    <circle cx="1095" cy="84" r="78" fill="none" stroke="#93c5fd" stroke-width="0.8" stroke-opacity="0.4"/>
+  </g>
+  <!-- Sparkle Stars -->
+  <g fill="#ffffff" opacity="0.9">
+    <circle cx="240" cy="72" r="2.2"/>
+    <circle cx="460" cy="54" r="1.8"/>
+    <circle cx="720" cy="88" r="2.4"/>
+    <circle cx="1210" cy="64" r="2.5"/>
+    <circle cx="1310" cy="128" r="2"/>
+  </g>
+</svg>

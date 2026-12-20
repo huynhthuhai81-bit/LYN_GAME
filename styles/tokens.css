@@ -1,0 +1,252 @@
+/* LYN GAME — 3 Complete Design System Templates */
+:root {
+  --font-heading: 'Barlow Condensed', 'Be Vietnam Pro', sans-serif;
+  --font-ui: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+
+  --radius-xl: 18px;
+  --radius-lg: 14px;
+  --radius-md: 10px;
+  --radius-sm: 8px;
+
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snappy: cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* =========================================================
+   TEMPLATE 01 (SUN) — MODERN LIGHT
+   Bright White, Sky Blue, Pastel Violet, Frosted Glass
+   ========================================================= */
+[data-theme="light"] {
+  --bg-base: #f4f8ff;
+  --bg-surface: rgba(255, 255, 255, 0.78);
+  --bg-surface-hover: rgba(255, 255, 255, 0.94);
+  --bg-elevated: rgba(255, 255, 255, 0.97);
+  --bg-header: rgba(248, 251, 255, 0.84);
+
+  --bg-atmosphere:
+    radial-gradient(ellipse 65% 50% at 15% 10%, rgba(147, 197, 253, 0.35), transparent 60%),
+    radial-gradient(ellipse 55% 48% at 88% 15%, rgba(196, 181, 253, 0.34), transparent 58%),
+    radial-gradient(ellipse 50% 42% at 50% 95%, rgba(186, 230, 253, 0.28), transparent 60%),
+    linear-gradient(160deg, #f8fbff 0%, #eef4ff 52%, #f5f1ff 100%);
+
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+
+  --accent-ice: #3b82f6;
+  --accent-gold: #6366f1;
+  --accent-crimson: #8b5cf6;
+  --accent-prism: linear-gradient(125deg, #60a5fa 0%, #a78bfa 50%, #38bdf8 100%);
+
+  --border-subtle: rgba(148, 163, 184, 0.30);
+  --border-strong: rgba(99, 102, 241, 0.45);
+  --glow-ice: rgba(59, 130, 246, 0.22);
+  --glow-crimson: rgba(99, 102, 241, 0.22);
+
+  --btn-primary-bg: linear-gradient(135deg, #3b82f6, #6366f1);
+  --btn-primary-border: rgba(99, 102, 241, 0.35);
+  --btn-primary-text: #ffffff;
+  --btn-primary-hover-bg: linear-gradient(135deg, #2563eb, #4f46e5);
+
+  --card-shadow: 0 12px 30px rgba(15, 23, 42, 0.07);
+  --card-hover-shadow: 0 18px 38px rgba(59, 130, 246, 0.16), 0 0 18px rgba(167, 139, 250, 0.14);
+
+  --hero-fade-bg:
+    linear-gradient(180deg, rgba(244, 248, 255, 0.12) 0%, transparent 32%, rgba(244, 248, 255, 0.52) 78%, rgba(244, 248, 255, 0.96) 100%),
+    linear-gradient(90deg, rgba(244, 248, 255, 0.45) 0%, transparent 14%, transparent 86%, rgba(244, 248, 255, 0.45) 100%);
+  --vignette-bg: radial-gradient(circle at 50% 40%, transparent 62%, rgba(196, 181, 253, 0.14) 100%);
+  --input-bg: rgba(255, 255, 255, 0.88);
+  --select-option-bg: #ffffff;
+
+  /* Global Semantic Game Tokens — Modern Light */
+  --game-stage-bg: radial-gradient(ellipse 80% 55% at 50% 0%, rgba(147, 197, 253, 0.28), transparent 62%),
+                   linear-gradient(165deg, rgba(255, 255, 255, 0.86) 0%, rgba(240, 246, 255, 0.92) 100%);
+  --game-panel-bg: rgba(255, 255, 255, 0.78);
+  --game-panel-alt: rgba(241, 245, 255, 0.88);
+  --game-border: rgba(148, 163, 184, 0.34);
+  --game-border-strong: rgba(99, 102, 241, 0.48);
+  --game-text: #0f172a;
+  --game-text-secondary: #334155;
+  --game-text-muted: #64748b;
+  --game-accent: #3b82f6;
+  --game-accent-gold: #4f46e5;
+  --game-pill-bg: rgba(59, 130, 246, 0.12);
+  --game-pill-border: rgba(59, 130, 246, 0.35);
+  --game-pill-text: #1d4ed8;
+  --game-card-front-bg: radial-gradient(circle at 50% 50%, rgba(147, 197, 253, 0.20), transparent 70%),
+                        linear-gradient(155deg, #ffffff 0%, #eef4ff 55%, #f3efff 100%);
+  --game-card-front-text: #0f172a;
+  --game-card-num-bg: rgba(255, 255, 255, 0.90);
+  --game-card-num-text: #1e293b;
+  --game-overlay-scrim: rgba(15, 23, 42, 0.45);
+  --game-modal-bg: linear-gradient(160deg, rgba(255, 255, 255, 0.97) 0%, rgba(241, 246, 255, 0.98) 100%);
+  --game-media-bg: rgba(226, 232, 240, 0.55);
+  --game-timer-track: rgba(15, 23, 42, 0.12);
+  --game-timer-ok: #2563eb;
+  --game-timer-warn: #d97706;
+  --game-timer-danger: #dc2626;
+  --game-answer-bg: rgba(241, 245, 255, 0.9);
+  --game-answer-shown-bg: linear-gradient(135deg, rgba(59, 130, 246, 0.16), rgba(139, 92, 246, 0.16));
+  --game-answer-text: #0f172a;
+  --game-btn-subtle-bg: rgba(255, 255, 255, 0.72);
+  --game-btn-subtle-hover: rgba(59, 130, 246, 0.14);
+}
+
+/* =========================================================
+   TEMPLATE 02 (SWORD) — CRIMSON ECLIPSE (Douma × Akaza)
+   ========================================================= */
+[data-theme="frozen"] {
+  --bg-base: #070408;
+  --bg-surface: rgba(18, 7, 13, 0.76);
+  --bg-surface-hover: rgba(28, 10, 19, 0.88);
+  --bg-elevated: rgba(20, 8, 15, 0.94);
+  --bg-header: rgba(9, 4, 8, 0.82);
+
+  --bg-atmosphere:
+    radial-gradient(ellipse 68% 48% at 50% 0%, rgba(118, 16, 44, 0.30), transparent 62%),
+    radial-gradient(ellipse 52% 45% at 15% 85%, rgba(88, 28, 135, 0.16), transparent 60%),
+    radial-gradient(ellipse 46% 42% at 88% 78%, rgba(124, 232, 255, 0.08), transparent 58%),
+    linear-gradient(165deg, #060307 0%, #11050a 48%, #0c0512 100%);
+
+  --text-primary: #f6f4f7;
+  --text-secondary: #cfc5cf;
+  --text-muted: #9c8f9d;
+
+  --accent-ice: #7ce8ff;
+  --accent-gold: #dfbe78;
+  --accent-crimson: #9e1b3c;
+  --accent-prism: linear-gradient(125deg, #7ce8ff 0%, #c4b5fd 32%, #dfbe78 58%, #be185d 84%, #7ce8ff 100%);
+
+  --border-subtle: rgba(223, 190, 120, 0.16);
+  --border-strong: rgba(223, 190, 120, 0.42);
+  --glow-ice: rgba(124, 232, 255, 0.28);
+  --glow-crimson: rgba(158, 27, 60, 0.36);
+
+  --btn-primary-bg: linear-gradient(135deg, rgba(158, 27, 60, 0.36), rgba(34, 14, 28, 0.65));
+  --btn-primary-border: rgba(223, 190, 120, 0.48);
+  --btn-primary-text: #f9f6f8;
+  --btn-primary-hover-bg: linear-gradient(135deg, rgba(158, 27, 60, 0.56), rgba(124, 232, 255, 0.22));
+
+  --card-shadow: 0 18px 42px rgba(3, 1, 5, 0.72);
+  --card-hover-shadow: 0 20px 48px rgba(158, 27, 60, 0.28), 0 0 24px rgba(124, 232, 255, 0.16);
+
+  --hero-fade-bg:
+    linear-gradient(180deg, rgba(7, 4, 8, 0.22) 0%, transparent 28%, rgba(7, 4, 8, 0.45) 75%, rgba(7, 4, 8, 0.96) 100%),
+    linear-gradient(90deg, rgba(7, 4, 8, 0.62) 0%, transparent 16%, transparent 84%, rgba(7, 4, 8, 0.62) 100%);
+  --vignette-bg: radial-gradient(circle at 50% 40%, transparent 52%, rgba(4, 1, 6, 0.62) 100%);
+  --input-bg: rgba(10, 4, 8, 0.65);
+  --select-option-bg: #14080f;
+
+  /* Global Semantic Game Tokens — Crimson Eclipse */
+  --game-stage-bg: radial-gradient(ellipse 80% 55% at 50% 0%, rgba(138, 22, 54, 0.24), transparent 65%),
+                   linear-gradient(165deg, rgba(14, 5, 11, 0.90) 0%, rgba(18, 8, 20, 0.94) 100%);
+  --game-panel-bg: rgba(12, 5, 10, 0.72);
+  --game-panel-alt: rgba(22, 8, 16, 0.82);
+  --game-border: rgba(223, 190, 120, 0.18);
+  --game-border-strong: rgba(223, 190, 120, 0.45);
+  --game-text: #f6f4f7;
+  --game-text-secondary: #cfc5cf;
+  --game-text-muted: #9c8f9d;
+  --game-accent: #7ce8ff;
+  --game-accent-gold: #dfbe78;
+  --game-pill-bg: rgba(223, 190, 120, 0.12);
+  --game-pill-border: rgba(223, 190, 120, 0.34);
+  --game-pill-text: #f3d796;
+  --game-card-front-bg: radial-gradient(circle at 50% 50%, rgba(158, 27, 60, 0.22), transparent 68%),
+                        linear-gradient(155deg, #160711 0%, #240a19 52%, #110818 100%);
+  --game-card-front-text: #fbf7f9;
+  --game-card-num-bg: rgba(8, 3, 8, 0.84);
+  --game-card-num-text: #f5df9d;
+  --game-overlay-scrim: rgba(5, 2, 7, 0.74);
+  --game-modal-bg: linear-gradient(160deg, rgba(18, 7, 14, 0.96) 0%, rgba(12, 6, 18, 0.98) 100%);
+  --game-media-bg: rgba(5, 2, 7, 0.90);
+  --game-timer-track: rgba(255, 255, 255, 0.12);
+  --game-timer-ok: #7ce8ff;
+  --game-timer-warn: #dfbe78;
+  --game-timer-danger: #f43f5e;
+  --game-answer-bg: rgba(255, 255, 255, 0.03);
+  --game-answer-shown-bg: linear-gradient(135deg, rgba(158, 27, 60, 0.36), rgba(124, 232, 255, 0.14));
+  --game-answer-text: #fff9eb;
+  --game-btn-subtle-bg: rgba(255, 255, 255, 0.04);
+  --game-btn-subtle-hover: rgba(158, 27, 60, 0.28);
+}
+
+/* =========================================================
+   TEMPLATE 03 (GOURD) — DESERT SAND (Naruto · Gaara & Làng Cát)
+   Earth Brown, Warm Sand Gold, Sunset Amber, Deep Seal Crimson
+   ========================================================= */
+[data-theme="sand"] {
+  --bg-base: #120a06;
+  --bg-surface: rgba(32, 18, 11, 0.78);
+  --bg-surface-hover: rgba(46, 26, 15, 0.90);
+  --bg-elevated: rgba(34, 19, 11, 0.95);
+  --bg-header: rgba(18, 10, 6, 0.84);
+
+  --bg-atmosphere:
+    radial-gradient(ellipse 66% 48% at 72% 6%, rgba(217, 119, 54, 0.26), transparent 60%),
+    radial-gradient(ellipse 52% 44% at 18% 82%, rgba(140, 29, 24, 0.24), transparent 58%),
+    radial-gradient(ellipse 46% 40% at 85% 88%, rgba(231, 190, 130, 0.12), transparent 55%),
+    linear-gradient(165deg, #100805 0%, #1d1009 48%, #140907 100%);
+
+  --text-primary: #fbf4ea;
+  --text-secondary: #dfd0be;
+  --text-muted: #b09880;
+
+  --accent-ice: #f3c476;
+  --accent-gold: #e7be82;
+  --accent-crimson: #9b261e;
+  --accent-prism: linear-gradient(125deg, #f3c476 0%, #d97736 48%, #9b261e 85%, #f3c476 100%);
+
+  --border-subtle: rgba(231, 190, 130, 0.20);
+  --border-strong: rgba(243, 196, 118, 0.48);
+  --glow-ice: rgba(243, 196, 118, 0.26);
+  --glow-crimson: rgba(217, 119, 54, 0.34);
+
+  --btn-primary-bg: linear-gradient(135deg, rgba(180, 83, 30, 0.48), rgba(118, 28, 22, 0.62));
+  --btn-primary-border: rgba(243, 196, 118, 0.52);
+  --btn-primary-text: #fff9f0;
+  --btn-primary-hover-bg: linear-gradient(135deg, rgba(217, 119, 54, 0.66), rgba(155, 38, 30, 0.72));
+
+  --card-shadow: 0 18px 42px rgba(8, 3, 1, 0.72);
+  --card-hover-shadow: 0 20px 46px rgba(217, 119, 54, 0.26), 0 0 22px rgba(231, 190, 130, 0.16);
+
+  --hero-fade-bg:
+    linear-gradient(180deg, rgba(18, 10, 6, 0.18) 0%, transparent 28%, rgba(18, 10, 6, 0.48) 76%, rgba(18, 10, 6, 0.96) 100%),
+    linear-gradient(90deg, rgba(18, 10, 6, 0.58) 0%, transparent 16%, transparent 84%, rgba(18, 10, 6, 0.58) 100%);
+  --vignette-bg: radial-gradient(circle at 50% 40%, transparent 52%, rgba(10, 4, 2, 0.58) 100%);
+  --input-bg: rgba(22, 12, 7, 0.72);
+  --select-option-bg: #1e110a;
+
+  /* Global Semantic Game Tokens — Desert Sand */
+  --game-stage-bg: radial-gradient(ellipse 80% 55% at 50% 0%, rgba(217, 119, 54, 0.22), transparent 65%),
+                   linear-gradient(165deg, rgba(24, 13, 8, 0.90) 0%, rgba(18, 10, 6, 0.95) 100%);
+  --game-panel-bg: rgba(26, 14, 8, 0.76);
+  --game-panel-alt: rgba(38, 21, 12, 0.86);
+  --game-border: rgba(231, 190, 130, 0.22);
+  --game-border-strong: rgba(243, 196, 118, 0.48);
+  --game-text: #fbf4ea;
+  --game-text-secondary: #dfd0be;
+  --game-text-muted: #b09880;
+  --game-accent: #f3c476;
+  --game-accent-gold: #e7be82;
+  --game-pill-bg: rgba(217, 119, 54, 0.18);
+  --game-pill-border: rgba(243, 196, 118, 0.38);
+  --game-pill-text: #f9d89c;
+  --game-card-front-bg: radial-gradient(circle at 50% 50%, rgba(217, 119, 54, 0.20), transparent 68%),
+                        linear-gradient(155deg, #22120a 0%, #341a0e 52%, #1a0d07 100%);
+  --game-card-front-text: #fff9f0;
+  --game-card-num-bg: rgba(18, 9, 5, 0.86);
+  --game-card-num-text: #f3c476;
+  --game-overlay-scrim: rgba(12, 6, 3, 0.74);
+  --game-modal-bg: linear-gradient(160deg, rgba(30, 16, 9, 0.96) 0%, rgba(20, 10, 6, 0.98) 100%);
+  --game-media-bg: rgba(12, 6, 3, 0.90);
+  --game-timer-track: rgba(255, 240, 220, 0.12);
+  --game-timer-ok: #f3c476;
+  --game-timer-warn: #f59e0b;
+  --game-timer-danger: #ef4444;
+  --game-answer-bg: rgba(255, 240, 220, 0.04);
+  --game-answer-shown-bg: linear-gradient(135deg, rgba(180, 83, 30, 0.38), rgba(140, 29, 24, 0.28));
+  --game-answer-text: #fff8eb;
+  --game-btn-subtle-bg: rgba(255, 240, 220, 0.04);
+  --game-btn-subtle-hover: rgba(217, 119, 54, 0.26);
+}
